@@ -14,3 +14,4 @@ header{position:sticky;top:0;z-index:5;background:#fff;display:flex;justify-cont
 footer{padding:40px 32px;color:#aaa;font-size:13px}
 @media(max-width:700px){header{padding:18px}nav a{margin-left:18px;letter-spacing:.15em;font-size:13px}.logo{font-size:14px}.hero{padding:0 24px}.hero h1{font-size:26px}.works{gap:64px}}
 .applink{display:inline-block;margin:0 32px 24px;padding:10px 22px;border:1px solid #111;letter-spacing:.2em;font-size:13px}.applink:hover{background:#111;color:#fff}
+.has-video{position:relative;overflow:hidden}.has-video video{position:absolute;object-fit:cover;display:block}
