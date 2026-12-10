@@ -1,0 +1,15 @@
+*{box-sizing:border-box;margin:0}body{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#111;background:#fff;font-weight:300}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:5;background:#fff;display:flex;justify-content:space-between;align-items:center;padding:28px 32px}
+.logo{letter-spacing:.15em;font-size:18px}nav a{margin-left:56px;letter-spacing:.4em;font-size:15px}nav a:hover,.back:hover{opacity:.5}
+.hero{min-height:70vh;display:flex;flex-direction:column;justify-content:center;padding:0 32%}
+.hero h1,.text h1{font-weight:300;font-size:36px;letter-spacing:.06em;margin-bottom:12px}.hero p{font-size:20px;color:#555}
+.works{display:flex;flex-direction:column;gap:120px;padding:40px 0 120px}
+.work img{width:100%;display:block;transition:opacity .3s}.work:hover img{opacity:.85}
+.cap{padding:20px 32px}.cap h2{font-weight:300;letter-spacing:.2em;font-size:22px}.cap p{color:#666;margin:8px 0;max-width:560px}.cap span{font-size:13px;color:#999}
+.project img{width:100%;display:block}
+.back{display:inline-block;padding:8px 32px 24px;letter-spacing:.2em;font-size:14px}.back.bottom{padding:40px 32px 80px}
+.text{max-width:680px;margin:14vh auto;padding:0 24px;line-height:1.6;color:#444}.text p{margin-bottom:16px}.meta{color:#999}
+.contact p{display:flex;gap:24px;font-size:18px}.contact span{width:110px;text-align:right;color:#999}
+footer{padding:40px 32px;color:#aaa;font-size:13px}
+@media(max-width:700px){header{padding:18px}nav a{margin-left:18px;letter-spacing:.15em;font-size:13px}.logo{font-size:14px}.hero{padding:0 24px}.hero h1{font-size:26px}.works{gap:64px}}
